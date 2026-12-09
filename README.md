@@ -1,16 +1,29 @@
-## Hi there 👋
+<p align="center">
+𓎢𓎠𓎟𓎠𓎡˗ˏˋ ꒰ ✉︎ ꒱ ˎˊ˗𓎢𓎠𓎟𓎠𓎡
+</p>
 
-<!--
-**HeartlessMonster/HeartlessMonster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+<strong>𓊈Flins i love you𓊉</strong>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+ <img width="736" height="568" alt="image" src="https://github.com/user-attachments/assets/b7872647-59d3-4f10-88d4-1a85f45fea73"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+I love you.
+</p>
+
+<p align="center">
+𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠
+</p>
+
+<p align="center">
+  <a href="https://github.com/HeartlessMonster/flins">
+    <img src="https://img.shields.io/github/stars/HeartlessMonster/flins?style=for-the-badge&color=3d0b0b" alt="GitHub stars">
+  </a>
+  <img src="https://img.shields.io/badge/Attempts-MIT-white" alt="Attempts: MIT">
+</p>
+
+<p align="center">
+  <a href="https://img.shields.io/github/v/release/HeartlessMonster/flins?style=for-the-badge&color=white">
