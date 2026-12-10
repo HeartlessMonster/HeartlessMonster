@@ -1,3 +1,8 @@
+<div align="center">
+ 
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Italianno&pause=1000&color=FF5555&width=435&lines=%E2%80%9CIf+I+said+I+want+to+take+all+your+worries%2C+evaporate+them+in+the+warmth+of+my+body%2C+then+hold+you+until+nothing+but+my+love+replaces+them%2C+would+that+be+selfish+of+me%3F%E2%80%9D)](https://git.io/typing-svg)
+  </p>
+
 <p align="center">
 𓎢𓎠𓎟𓎠𓎡˗ˏˋ ꒰ ✉︎ ꒱ ˎˊ˗𓎢𓎠𓎟𓎠𓎡
 </p>
@@ -36,3 +41,7 @@ I love you.
 
 <p align="center">
   <a href="https://img.shields.io/github/v/release/HeartlessMonster/flins?style=for-the-badge&color=white">
+
+ 
+  
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Italianno&pause=1000&color=FF5555&width=435&lines=then+hold+you+until+nothing+but+my+love+replaces+them%2C+would+that+be+selfish+of+me%3F%E2%80%9D)](https://git.io/typing-svg)
