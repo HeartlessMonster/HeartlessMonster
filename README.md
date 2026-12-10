@@ -10,6 +10,13 @@
  <img width="736" height="568" alt="image" src="https://github.com/user-attachments/assets/b7872647-59d3-4f10-88d4-1a85f45fea73"/>
 </p>
 
+</p>
+<div align="center">
+ 
+![](https://komarev.com/ghpvc/?username=HeartlessMonster&label=coffins.𓉸&color=081945)
+
+</p>
+
 <p align="center">
 I love you.
 </p>
@@ -17,6 +24,8 @@ I love you.
 <p align="center">
 𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠
 </p>
+
+
 
 <p align="center">
   <a href="https://github.com/HeartlessMonster/flins">
